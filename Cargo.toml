@@ -1,0 +1,8 @@
+[package]
+name = "forge-microkernel"
+version = "0.1.0"
+edition = "2024"
+description = "no_std x86_64 microkernel primitives verified on host"
+license = "MIT"
+
+[dependencies]
