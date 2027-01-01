@@ -1,5 +1,7 @@
 # forge-microkernel
 
+[![CI](https://github.com/mueezahmed455/forge-microkernel/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/forge-microkernel/actions/workflows/ci.yml)
+
 Pure Rust (`edition = "2024"`, zero external crates) `no_std` x86_64 microkernel primitives verified on host.
 
 ## Scope
